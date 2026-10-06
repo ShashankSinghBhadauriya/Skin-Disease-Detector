@@ -1,0 +1,11 @@
+# Pinned to versions verified on Python 3.13.
+# Regenerate model artifacts BEFORE deploying if these change.
+streamlit>=1.45,<2.0
+tensorflow>=2.21,<2.22
+keras>=3.11
+xgboost>=3.1
+joblib>=1.4
+numpy>=2.2
+pandas>=2.2
+scikit-learn>=1.7
+pillow>=11.0

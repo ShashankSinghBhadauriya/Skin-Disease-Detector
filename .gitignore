@@ -1,0 +1,22 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+
+# Generated metrics (regenerate with: python evaluate_models.py)
+# Uncomment if you do not want to commit it:
+# model_metrics.json
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
